@@ -7,7 +7,7 @@ import "./App.css";
 
 function App() {
   const levels = [
-    { name: "Level 1", words: ["anime", "codes"] },
+    { name: "Level 1", words: ["anime", "codes", "jashua"] },
     { name: "Level 2", words: ["kowshik", "game","unity"] },
     { name: "Level 3", words: ["react", "vite", "grome"] },
     { name: "Level 4", words: ["javascript", "python", "ace","github"] },
